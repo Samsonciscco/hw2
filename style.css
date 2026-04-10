@@ -1,0 +1,44 @@
+body{
+	background-color: ghostwhite;
+	font-family: arial;
+}
+.form{
+	margin-left: 40%;
+	margin-top: 10%;
+	background-color: blueviolet;
+	height: 300px;
+	width: 300px;
+	border-radius: 10px;
+	color: white;
+}
+.form_style{
+	text-align: center;
+	margin: 20px;
+	padding-top: 10px;
+
+}
+.hrline{
+	margin-left: 100px;
+	margin-right: 100px;
+}
+input{
+	padding: 10px;
+	background-color: black;
+	border-radius: 5px;
+	margin-bottom: 20px;
+	border: 1px solid blueviolet;
+	color: white;
+}
+button{
+	padding: 10px;
+	font-family: arial;
+	background-color: blueviolet;
+	border-radius: 5px;
+	color: white;
+	border: 1px solid white;
+	font-weight: bold;
+}
+::placeholder{
+	color: white;
+	/*font-weight: bold;*/
+}
